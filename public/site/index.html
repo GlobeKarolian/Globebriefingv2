@@ -1,0 +1,51 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Boston Briefing • Internal Beta</title>
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+  <header class="top">
+    <div class="beta">INTERNAL BETA / DO NOT SHARE</div>
+    <h1>Boston Briefing</h1>
+    <p class="tag">AI-written script • AI recreation of Matt Karolian’s voice • Facts only</p>
+  </header>
+
+  <main class="wrap">
+    <section class="card now-playing">
+      <h2 id="now-title">Loading latest episode…</h2>
+      <audio id="player" controls preload="none"></audio>
+      <div class="meta">
+        <button id="btn-refresh" class="btn">Refresh</button>
+        <a id="rss-link" class="btn ghost" target="_blank" rel="noopener">Podcast RSS</a>
+        <a id="notes-link" class="btn ghost" target="_blank" rel="noopener">Shownotes</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Past episodes</h3>
+      <ul id="episodes" class="episodes"></ul>
+    </section>
+
+    <section class="card small">
+      <h3>About this test</h3>
+      <ul>
+        <li>Stories are summarized by AI from major Boston outlets (Globe, Boston.com, B-Side).</li>
+        <li>Attributions are woven naturally into the script.</li>
+        <li>This is an internal beta. Please do not share externally.</li>
+        <li>Feedback? Email <a href="mailto:Matt@Boston.com">Matt@Boston.com</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="year"></span> Boston Briefing • Internal Beta</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

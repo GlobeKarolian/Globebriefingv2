@@ -1,0 +1,15 @@
+
+daily_limit_per_source: 6
+exclude_keywords:
+  - opinion
+  - editorial
+  - letters
+  - column
+
+sources:
+  - name: The Boston Globe
+    rss: https://www.bostonglobe.com/rss/metro.xml
+  - name: Boston.com
+    rss: https://www.boston.com/tag/boston/feed/
+  - name: B-Side Boston (beehiiv)
+    rss: https://bside.beehiiv.com/feed
